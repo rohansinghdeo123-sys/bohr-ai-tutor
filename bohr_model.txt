@@ -1,0 +1,14 @@
+Bohr’s Atomic Model explains the structure of an atom.
+
+According to Bohr, electrons revolve around the nucleus in fixed circular paths called orbits.
+
+Each orbit has a fixed energy and is called an energy level.
+
+Electrons do not lose energy while revolving in these fixed orbits.
+
+Energy is absorbed or emitted only when an electron jumps from one orbit to another.
+
+When an electron absorbs energy, it moves to a higher energy level.
+When an electron emits energy, it moves to a lower energy level.
+
+Bohr’s model explains the stability of atoms but does not work well for atoms with many electrons.
